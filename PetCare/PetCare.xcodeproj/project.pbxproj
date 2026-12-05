@@ -1,0 +1,496 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA0000000000000000000003 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000002 /* AppState.swift */; };
+		AA0000000000000000000005 /* PetCareApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000004 /* PetCareApp.swift */; };
+		AA0000000000000000000007 /* CareCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000006 /* CareCategory.swift */; };
+		AA0000000000000000000009 /* CareEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000008 /* CareEntry.swift */; };
+		AA000000000000000000000B /* Pet.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000000A /* Pet.swift */; };
+		AA000000000000000000000D /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000000C /* User.swift */; };
+		AA000000000000000000000F /* BiometricService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000000E /* BiometricService.swift */; };
+		AA0000000000000000000011 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000010 /* NotificationService.swift */; };
+		AA0000000000000000000013 /* StorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000012 /* StorageService.swift */; };
+		AA0000000000000000000015 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000014 /* AppColors.swift */; };
+		AA0000000000000000000017 /* AppConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000016 /* AppConstants.swift */; };
+		AA0000000000000000000019 /* DateExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000018 /* DateExtensions.swift */; };
+		AA000000000000000000001B /* AuthenticationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000001A /* AuthenticationViewModel.swift */; };
+		AA000000000000000000001D /* CareViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000001C /* CareViewModel.swift */; };
+		AA000000000000000000001F /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000001E /* DashboardViewModel.swift */; };
+		AA0000000000000000000021 /* PetViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000020 /* PetViewModel.swift */; };
+		AA0000000000000000000023 /* SearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000022 /* SearchViewModel.swift */; };
+		AA0000000000000000000025 /* BiometricLoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000024 /* BiometricLoginView.swift */; };
+		AA0000000000000000000027 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000026 /* LoginView.swift */; };
+		AA0000000000000000000029 /* AddCareView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000028 /* AddCareView.swift */; };
+		AA000000000000000000002B /* CareDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000002A /* CareDetailView.swift */; };
+		AA000000000000000000002D /* CareListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000002C /* CareListView.swift */; };
+		AA000000000000000000002F /* CareRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000002E /* CareRowView.swift */; };
+		AA0000000000000000000031 /* EditCareView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000030 /* EditCareView.swift */; };
+		AA0000000000000000000033 /* BottomNavigationBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000032 /* BottomNavigationBar.swift */; };
+		AA0000000000000000000035 /* CustomButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000034 /* CustomButton.swift */; };
+		AA0000000000000000000037 /* CustomTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000036 /* CustomTextField.swift */; };
+		AA0000000000000000000039 /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000038 /* EmptyStateView.swift */; };
+		AA000000000000000000003B /* PetThumbnailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000003A /* PetThumbnailView.swift */; };
+		AA000000000000000000003D /* StatusBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000003C /* StatusBadge.swift */; };
+		AA000000000000000000003F /* DashboardCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000003E /* DashboardCard.swift */; };
+		AA0000000000000000000041 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000040 /* DashboardView.swift */; };
+		AA0000000000000000000043 /* UpcomingAppointmentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000042 /* UpcomingAppointmentView.swift */; };
+		AA0000000000000000000045 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000044 /* MainTabView.swift */; };
+		AA0000000000000000000047 /* AddPetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000046 /* AddPetView.swift */; };
+		AA0000000000000000000049 /* EditPetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000048 /* EditPetView.swift */; };
+		AA000000000000000000004B /* PetDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000004A /* PetDetailView.swift */; };
+		AA000000000000000000004D /* PetListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000004C /* PetListView.swift */; };
+		AA000000000000000000004F /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000004E /* ProfileView.swift */; };
+		AA0000000000000000000051 /* SearchFilterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000050 /* SearchFilterView.swift */; };
+		AA0000000000000000000053 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000052 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA0000000000000000000057 /* PetCare.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PetCare.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0000000000000000000052 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA0000000000000000000054 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA0000000000000000000055 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		AA0000000000000000000056 /* project.yml */ = {isa = PBXFileReference; lastKnownFileType = text; path = project.yml; sourceTree = "<group>"; };
+		AA0000000000000000000002 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		AA0000000000000000000004 /* PetCareApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetCareApp.swift; sourceTree = "<group>"; };
+		AA0000000000000000000006 /* CareCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CareCategory.swift; sourceTree = "<group>"; };
+		AA0000000000000000000008 /* CareEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CareEntry.swift; sourceTree = "<group>"; };
+		AA000000000000000000000A /* Pet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pet.swift; sourceTree = "<group>"; };
+		AA000000000000000000000C /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		AA000000000000000000000E /* BiometricService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BiometricService.swift; sourceTree = "<group>"; };
+		AA0000000000000000000010 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		AA0000000000000000000012 /* StorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageService.swift; sourceTree = "<group>"; };
+		AA0000000000000000000014 /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		AA0000000000000000000016 /* AppConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConstants.swift; sourceTree = "<group>"; };
+		AA0000000000000000000018 /* DateExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateExtensions.swift; sourceTree = "<group>"; };
+		AA000000000000000000001A /* AuthenticationViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationViewModel.swift; sourceTree = "<group>"; };
+		AA000000000000000000001C /* CareViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CareViewModel.swift; sourceTree = "<group>"; };
+		AA000000000000000000001E /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		AA0000000000000000000020 /* PetViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetViewModel.swift; sourceTree = "<group>"; };
+		AA0000000000000000000022 /* SearchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewModel.swift; sourceTree = "<group>"; };
+		AA0000000000000000000024 /* BiometricLoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BiometricLoginView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000026 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000028 /* AddCareView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddCareView.swift; sourceTree = "<group>"; };
+		AA000000000000000000002A /* CareDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CareDetailView.swift; sourceTree = "<group>"; };
+		AA000000000000000000002C /* CareListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CareListView.swift; sourceTree = "<group>"; };
+		AA000000000000000000002E /* CareRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CareRowView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000030 /* EditCareView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditCareView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000032 /* BottomNavigationBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BottomNavigationBar.swift; sourceTree = "<group>"; };
+		AA0000000000000000000034 /* CustomButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomButton.swift; sourceTree = "<group>"; };
+		AA0000000000000000000036 /* CustomTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomTextField.swift; sourceTree = "<group>"; };
+		AA0000000000000000000038 /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		AA000000000000000000003A /* PetThumbnailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetThumbnailView.swift; sourceTree = "<group>"; };
+		AA000000000000000000003C /* StatusBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBadge.swift; sourceTree = "<group>"; };
+		AA000000000000000000003E /* DashboardCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardCard.swift; sourceTree = "<group>"; };
+		AA0000000000000000000040 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000042 /* UpcomingAppointmentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpcomingAppointmentView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000044 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000046 /* AddPetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddPetView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000048 /* EditPetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditPetView.swift; sourceTree = "<group>"; };
+		AA000000000000000000004A /* PetDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetDetailView.swift; sourceTree = "<group>"; };
+		AA000000000000000000004C /* PetListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetListView.swift; sourceTree = "<group>"; };
+		AA000000000000000000004E /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000050 /* SearchFilterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchFilterView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA000000000000000000006B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA0000000000000000000058 = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000005C /* App */,
+				AA000000000000000000005D /* Models */,
+				AA000000000000000000005A /* Views */,
+				AA000000000000000000005E /* ViewModels */,
+				AA000000000000000000005F /* Services */,
+				AA000000000000000000005B /* Resources */,
+				AA0000000000000000000060 /* Utilities */,
+				AA0000000000000000000054 /* Info.plist */,
+				AA0000000000000000000055 /* README.md */,
+				AA0000000000000000000056 /* project.yml */,
+				AA0000000000000000000059 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000059 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000057 /* PetCare.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000005B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000052 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000005C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000002 /* AppState.swift */,
+				AA0000000000000000000004 /* PetCareApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000005D /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000006 /* CareCategory.swift */,
+				AA0000000000000000000008 /* CareEntry.swift */,
+				AA000000000000000000000A /* Pet.swift */,
+				AA000000000000000000000C /* User.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000005E /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000001A /* AuthenticationViewModel.swift */,
+				AA000000000000000000001C /* CareViewModel.swift */,
+				AA000000000000000000001E /* DashboardViewModel.swift */,
+				AA0000000000000000000020 /* PetViewModel.swift */,
+				AA0000000000000000000022 /* SearchViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000005F /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000000E /* BiometricService.swift */,
+				AA0000000000000000000010 /* NotificationService.swift */,
+				AA0000000000000000000012 /* StorageService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000060 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000014 /* AppColors.swift */,
+				AA0000000000000000000016 /* AppConstants.swift */,
+				AA0000000000000000000018 /* DateExtensions.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000005A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000061 /* Authentication */,
+				AA0000000000000000000062 /* Dashboard */,
+				AA0000000000000000000063 /* Pets */,
+				AA0000000000000000000064 /* Care */,
+				AA0000000000000000000065 /* Search */,
+				AA0000000000000000000066 /* Profile */,
+				AA0000000000000000000067 /* Components */,
+				AA0000000000000000000044 /* MainTabView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000061 /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000024 /* BiometricLoginView.swift */,
+				AA0000000000000000000026 /* LoginView.swift */,
+			);
+			path = Authentication;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000062 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000003E /* DashboardCard.swift */,
+				AA0000000000000000000040 /* DashboardView.swift */,
+				AA0000000000000000000042 /* UpcomingAppointmentView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000063 /* Pets */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000046 /* AddPetView.swift */,
+				AA0000000000000000000048 /* EditPetView.swift */,
+				AA000000000000000000004A /* PetDetailView.swift */,
+				AA000000000000000000004C /* PetListView.swift */,
+			);
+			path = Pets;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000064 /* Care */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000028 /* AddCareView.swift */,
+				AA000000000000000000002A /* CareDetailView.swift */,
+				AA000000000000000000002C /* CareListView.swift */,
+				AA000000000000000000002E /* CareRowView.swift */,
+				AA0000000000000000000030 /* EditCareView.swift */,
+			);
+			path = Care;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000065 /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000050 /* SearchFilterView.swift */,
+			);
+			path = Search;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000066 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000004E /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000067 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000032 /* BottomNavigationBar.swift */,
+				AA0000000000000000000034 /* CustomButton.swift */,
+				AA0000000000000000000036 /* CustomTextField.swift */,
+				AA0000000000000000000038 /* EmptyStateView.swift */,
+				AA000000000000000000003A /* PetThumbnailView.swift */,
+				AA000000000000000000003C /* StatusBadge.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA0000000000000000000069 /* PetCare */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA000000000000000000006E /* Build configuration list for PBXNativeTarget "PetCare" */;
+			buildPhases = (
+				AA000000000000000000006A /* Sources */,
+				AA000000000000000000006B /* Frameworks */,
+				AA000000000000000000006C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PetCare;
+			productName = PetCare;
+			productReference = AA0000000000000000000057 /* PetCare.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA0000000000000000000068 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = AA000000000000000000006D /* Build configuration list for PBXProject "PetCare" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA0000000000000000000058;
+			productRefGroup = AA0000000000000000000059 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA0000000000000000000069 /* PetCare */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA000000000000000000006C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000053 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA000000000000000000006A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000003 /* AppState.swift in Sources */,
+				AA0000000000000000000005 /* PetCareApp.swift in Sources */,
+				AA0000000000000000000007 /* CareCategory.swift in Sources */,
+				AA0000000000000000000009 /* CareEntry.swift in Sources */,
+				AA000000000000000000000B /* Pet.swift in Sources */,
+				AA000000000000000000000D /* User.swift in Sources */,
+				AA000000000000000000000F /* BiometricService.swift in Sources */,
+				AA0000000000000000000011 /* NotificationService.swift in Sources */,
+				AA0000000000000000000013 /* StorageService.swift in Sources */,
+				AA0000000000000000000015 /* AppColors.swift in Sources */,
+				AA0000000000000000000017 /* AppConstants.swift in Sources */,
+				AA0000000000000000000019 /* DateExtensions.swift in Sources */,
+				AA000000000000000000001B /* AuthenticationViewModel.swift in Sources */,
+				AA000000000000000000001D /* CareViewModel.swift in Sources */,
+				AA000000000000000000001F /* DashboardViewModel.swift in Sources */,
+				AA0000000000000000000021 /* PetViewModel.swift in Sources */,
+				AA0000000000000000000023 /* SearchViewModel.swift in Sources */,
+				AA0000000000000000000025 /* BiometricLoginView.swift in Sources */,
+				AA0000000000000000000027 /* LoginView.swift in Sources */,
+				AA0000000000000000000029 /* AddCareView.swift in Sources */,
+				AA000000000000000000002B /* CareDetailView.swift in Sources */,
+				AA000000000000000000002D /* CareListView.swift in Sources */,
+				AA000000000000000000002F /* CareRowView.swift in Sources */,
+				AA0000000000000000000031 /* EditCareView.swift in Sources */,
+				AA0000000000000000000033 /* BottomNavigationBar.swift in Sources */,
+				AA0000000000000000000035 /* CustomButton.swift in Sources */,
+				AA0000000000000000000037 /* CustomTextField.swift in Sources */,
+				AA0000000000000000000039 /* EmptyStateView.swift in Sources */,
+				AA000000000000000000003B /* PetThumbnailView.swift in Sources */,
+				AA000000000000000000003D /* StatusBadge.swift in Sources */,
+				AA000000000000000000003F /* DashboardCard.swift in Sources */,
+				AA0000000000000000000041 /* DashboardView.swift in Sources */,
+				AA0000000000000000000043 /* UpcomingAppointmentView.swift in Sources */,
+				AA0000000000000000000045 /* MainTabView.swift in Sources */,
+				AA0000000000000000000047 /* AddPetView.swift in Sources */,
+				AA0000000000000000000049 /* EditPetView.swift in Sources */,
+				AA000000000000000000004B /* PetDetailView.swift in Sources */,
+				AA000000000000000000004D /* PetListView.swift in Sources */,
+				AA000000000000000000004F /* ProfileView.swift in Sources */,
+				AA0000000000000000000051 /* SearchFilterView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA000000000000000000006F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		AA0000000000000000000070 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.9;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA0000000000000000000071 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.petcare.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AA0000000000000000000072 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.petcare.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA000000000000000000006D /* Build configuration list for PBXProject "PetCare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000000000000000000006F /* Debug */,
+				AA0000000000000000000070 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA000000000000000000006E /* Build configuration list for PBXNativeTarget "PetCare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000071 /* Debug */,
+				AA0000000000000000000072 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA0000000000000000000068 /* Project object */;
+}
